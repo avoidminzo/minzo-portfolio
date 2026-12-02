@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minzo — Work | Web Development, Backend & UI Design</title>
+  <meta
+    name="description"
+    content="Portfolio of Minzo (Minzonabido) — Web Developer, Backend Engineer & UI Designer based in Bangladesh. Python, Node.js, HTML, CSS, JavaScript."
+  />
+
+  <!-- Favicon / Browser Tab Logo -->
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="./favicon.png" type="image/png" sizes="64x64" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180" />
+  <meta name="theme-color" content="#03080d" />
+
+  <!-- Fonts: Satoshi (Display & UI Sans) + Cormorant Garamond (Editorial Italic Accent) + JetBrains Mono -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link
+    href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Architectural Background Layer: Deep Teal Ambient Glows + Vertical Grid Lines + Subtle Film Grain -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="glow glow--top"></div>
+    <div class="glow glow--mid"></div>
+    <div class="glow glow--bottom"></div>
+    <div class="grid-lines">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="noise-overlay"></div>
+  </div>
+
+  <!-- Route / Project Window Wipe Transition -->
+  <div class="transition-cover" id="transitionCover" aria-hidden="true"></div>
+
+  <!-- Top Persistent Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#work" class="brand-mark" aria-label="Minzo — Back to top">
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M4 30V6H12.5L18 16.2L23.5 6H32V30H25.2V17.4L18 29.8L10.8 17.4V30H4Z" fill="currentColor" />
+          <rect x="27" y="6" width="5" height="5" fill="#12A8E8" />
+        </svg>
+      </a>
+
+      <nav id="main-navigation" class="main-nav" aria-label="Primary Navigation">
+        <a href="#work" class="nav-link is-active" data-section="work" data-roll>WORK</a>
+        <a href="#about" class="nav-link" data-section="about" data-roll>ABOUT</a>
+        <a href="#approach" class="nav-link" data-section="approach" data-roll>APPROACH</a>
+        <a href="#contact" class="nav-link" data-section="contact" data-roll>CONTACT</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="cta-btn" id="headerCta">
+          <span data-roll>Start a project</span>
+        </a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__inner">
+      <span class="eyebrow">NAVIGATION</span>
+      <nav class="mobile-drawer__nav">
+        <a href="#work" class="mobile-link" data-close-drawer>WORK</a>
+        <a href="#about" class="mobile-link" data-close-drawer>ABOUT</a>
+        <a href="#approach" class="mobile-link" data-close-drawer>APPROACH</a>
+        <a href="#contact" class="mobile-link" data-close-drawer>CONTACT</a>
+      </nav>
+      <div class="mobile-drawer__meta">
+        <p>Minzo (Minzonabido) — Based in Bangladesh</p>
+        <div class="mobile-drawer__socials">
+          <a href="https://github.com/avoidminzo" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.instagram.com/avoid_minzo" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          <a href="https://www.tiktok.com/@minzonabido" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
+          <a href="https://discord.com/users/1188381790675677265" target="_blank" rel="noopener noreferrer">Discord ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Left Middle Logo & Social Rail (matching aerukart.com left-middle rail) -->
+  <aside class="social-rail" aria-label="Minzo Mark and Social Profiles">
+    <a
+      href="#about"
+      class="rail-btn rail-btn--logo"
+      aria-label="Minzo — About & Identity"
+      title="Minzo (Minzonabido)"
+    >
+      <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 30V6H12.5L18 16.2L23.5 6H32V30H25.2V17.4L18 29.8L10.8 17.4V30H4Z" fill="currentColor" />
+        <rect x="27" y="6" width="5" height="5" fill="#12A8E8" />
+      </svg>
+    </a>
+    <a
+      href="https://github.com/avoidminzo"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="rail-btn"
+      aria-label="GitHub — avoidminzo"
+      title="GitHub"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" />
+      </svg>
+    </a>
+    <a
+      href="https://www.instagram.com/avoid_minzo"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="rail-btn"
+      aria-label="Instagram — avoid_minzo"
+      title="Instagram"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <rect x="3" y="3" width="18" height="18" rx="4" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" />
+      </svg>
+    </a>
+    <a
+      href="https://www.tiktok.com/@minzonabido"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="rail-btn"
+      aria-label="TikTok — minzonabido"
+      title="TikTok"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+      </svg>
+    </a>
+    <a
+      href="https://discord.com/users/1188381790675677265"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="rail-btn"
+      aria-label="Discord — Minzo"
+      title="Discord"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M9.5 11.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm5 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z" fill="currentColor" />
+        <path d="M18.6 6.2A14.2 14.2 0 0 0 15 5l-.5 1a13 13 0 0 0-5 0L9 5a14.2 14.2 0 0 0-3.6 1.2C3 9.7 2.4 13.1 2.7 16.5A14.5 14.5 0 0 0 7.1 19l1-1.6a9.3 9.3 0 0 1-1.5-.7l.4-.3a10.4 10.4 0 0 0 10 0l.4.3c-.5.3-1 .5-1.5.7l1 1.6a14.5 14.5 0 0 0 4.4-2.5c.4-3.9-.6-7.3-2.7-10.3Z" />
+      </svg>
+    </a>
+  </aside>
+
+  <!-- Right Edge Ribbon (inspired by aerukart.com edge tab) -->
+  <a href="#contact" class="edge-ribbon" aria-label="Available for projects — Based in Bangladesh">
+    <span class="edge-ribbon__mark">M.</span>
+    <span class="edge-ribbon__text">Available</span>
+  </a>
+
+  <main class="page-shell">
+    <!-- =========================================================
+         SECTION 1: /WORK ARCHIVE HERO & ASYMMETRIC PROJECT GRID
+         ========================================================= -->
+    <section id="work" class="work-section section-pad">
+      <div class="container">
+        <div class="projects-intro">
+          <div class="projects-intro__left" data-reveal>
+            <span class="eyebrow">MY WORK</span>
+            <h1 class="display-title">
+              A selection<br />
+              <em>of my work.</em>
+            </h1>
+          </div>
+
+          <div class="projects-intro__right" data-reveal>
+            <p class="intro-copy">
+              A curated archive of full-stack web development, backend systems, and sharp UI design by
+              <strong>Minzo (Minzonabido)</strong> — built with Python, Node.js, HTML, CSS &amp; JavaScript.
+            </p>
+            <div class="intro-meta-row">
+              <span class="muted-count" id="totalCountLabel">8 PROJECTS</span>
+              <span class="meta-divider">/</span>
+              <span class="muted-count">BASED IN BANGLADESH</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filter Bar & Live Count -->
+        <div class="filter-bar" data-reveal>
+          <div class="filter-group" role="group" aria-label="Filter projects by discipline">
+            <button type="button" class="filter-btn is-active" data-filter="ALL" data-roll>ALL</button>
+            <button type="button" class="filter-btn" data-filter="UI DESIGN" data-roll>UI DESIGN</button>
+            <button type="button" class="filter-btn" data-filter="FRONTEND" data-roll>FRONTEND</button>
+            <button type="button" class="filter-btn" data-filter="BACKEND" data-roll>BACKEND</button>
+            <button type="button" class="filter-btn" data-filter="PYTHON" data-roll>PYTHON</button>
+            <button type="button" class="filter-btn" data-filter="NODE.JS" data-roll>NODE.JS</button>
+          </div>
+
+          <div class="shown-counter" id="shownCounter" aria-live="polite">
+            8 PROJECTS SHOWN
+          </div>
+        </div>
+
+        <!-- Asymmetric Editorial Project Grid -->
+        <div class="projects-archive" id="projectsArchive" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: ABOUT MINZO (02 / BEHIND MINZO)
+         ========================================================= -->
+    <section id="about" class="about-section section-pad">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">02 / BEHIND MINZO</span>
+          <h2 class="section-title">
+            Code with structure.<br />
+            <em>Interfaces with edge.</em>
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio" data-reveal>
+            <p class="lead-copy">
+              I’m <strong>Minzo</strong> (also known online as <strong>Minzonabido</strong>), a web developer and UI designer based in <strong>Bangladesh</strong>.
+            </p>
+            <p class="body-copy">
+              My work lives at the intersection of resilient backend architecture and crisp, intentional front-end craft. Whether designing an editorial interface from scratch or engineering fast APIs in Python and Node.js, I care deeply about clarity, speed, and visual precision.
+            </p>
+            <div class="about-actions">
+              <a href="https://github.com/avoidminzo" target="_blank" rel="noopener noreferrer" class="outline-btn">
+                <span data-roll>Explore GitHub</span>
+                <span class="arrow-ic">↗</span>
+              </a>
+              <span class="live-clock" id="dhakaClock">DHAKA · --:-- BST</span>
+            </div>
+          </div>
+
+          <div class="skills-matrix" data-reveal>
+            <div class="matrix-cell">
+              <span class="matrix-index">01</span>
+              <h3>Identity</h3>
+              <p>Minzo (Minzonabido)</p>
+              <small>Based in Bangladesh</small>
+            </div>
+            <div class="matrix-cell">
+              <span class="matrix-index">02</span>
+              <h3>Core Focus</h3>
+              <p>Web Development &amp; UI Design</p>
+              <small>Backend Systems · Interfaces</small>
+            </div>
+            <div class="matrix-cell matrix-cell--wide">
+              <span class="matrix-index">03</span>
+              <h3>Technical Stack</h3>
+              <div class="stack-badges">
+                <span>Python</span>
+                <span>Node.js</span>
+                <span>JavaScript</span>
+                <span>HTML5</span>
+                <span>CSS3</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: APPROACH (03 / INTERACTIVE NUMBERED PILLARS)
+         ========================================================= -->
+    <section id="approach" class="approach-section section-pad">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">03 / MY APPROACH</span>
+          <h2 class="section-title">
+            What I build.<br />
+            <em>How I work.</em>
+          </h2>
+        </div>
+
+        <div class="approach-board" data-reveal>
+          <div class="approach-tabs" role="tablist" aria-label="Engineering and design approach">
+            <button type="button" class="approach-tab is-active" data-approach="0" role="tab" aria-selected="true">
+              <span class="tab-num">01</span>
+              <span class="tab-title">UI Design &amp; Visual Systems</span>
+            </button>
+            <button type="button" class="approach-tab" data-approach="1" role="tab" aria-selected="false">
+              <span class="tab-num">02</span>
+              <span class="tab-title">Frontend Engineering</span>
+            </button>
+            <button type="button" class="approach-tab" data-approach="2" role="tab" aria-selected="false">
+              <span class="tab-num">03</span>
+              <span class="tab-title">Backend &amp; API Architecture</span>
+            </button>
+          </div>
+
+          <div class="approach-panel" id="approachPanel" role="tabpanel">
+            <!-- Populated cleanly via app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER / CONTACT SECTION (AERUK-INSPIRED EDITORIAL CLOSER)
+       ========================================================= -->
+  <footer id="contact" class="site-footer section-pad">
+    <div class="container">
+      <a href="#contact-drawer" class="footer-invitation" id="openContactModal" data-reveal>
+        <div class="footer-invitation__text">
+          Have something<br />
+          <em>in mind?</em>
+        </div>
+        <span class="footer-invitation__arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <p class="footer-subtitle" data-reveal>
+        Tell me about your web app, backend API, or UI design idea — or reach me directly on any channel below.
+      </p>
+
+      <div class="contact-channels" data-reveal>
+        <a href="https://github.com/avoidminzo" target="_blank" rel="noopener noreferrer" class="channel-link">
+          <span class="channel-label">GITHUB</span>
+          <span class="channel-val">github.com/avoidminzo ↗</span>
+        </a>
+        <a href="https://www.instagram.com/avoid_minzo" target="_blank" rel="noopener noreferrer" class="channel-link">
+          <span class="channel-label">INSTAGRAM</span>
+          <span class="channel-val">@avoid_minzo ↗</span>
+        </a>
+        <a href="https://www.tiktok.com/@minzonabido" target="_blank" rel="noopener noreferrer" class="channel-link">
+          <span class="channel-label">TIKTOK</span>
+          <span class="channel-val">@minzonabido ↗</span>
+        </a>
+        <a href="https://discord.com/users/1188381790675677265" target="_blank" rel="noopener noreferrer" class="channel-link">
+          <span class="channel-label">DISCORD</span>
+          <span class="channel-val">Direct Profile ↗</span>
+        </a>
+      </div>
+
+      <!-- Quick Project Brief Composer (Formspree Vanilla JS AJAX Integration) -->
+      <form
+        class="brief-composer"
+        id="briefComposer"
+        action="https://formspree.io/f/xaeoggpd"
+        method="POST"
+        data-reveal
+      >
+        <div class="brief-composer__header">
+          <span class="eyebrow">START A PROJECT</span>
+          <span class="brief-status" id="briefStatus">DIRECT INQUIRY · DELIVERED VIA FORMSPREE</span>
+        </div>
+
+        <div class="fs-feedback fs-feedback--success" data-fs-success role="status"></div>
+        <div class="fs-feedback fs-feedback--error" data-fs-error role="alert"></div>
+
+        <div class="brief-grid">
+          <div class="brief-field">
+            <label for="briefName" class="sr-only">Your name or studio</label>
+            <input
+              type="text"
+              id="briefName"
+              name="name"
+              placeholder="Your name or studio"
+              data-fs-field
+              required
+            />
+            <span class="fs-field-error" data-fs-error="name"></span>
+          </div>
+
+          <div class="brief-field">
+            <label for="briefEmail" class="sr-only">Your email</label>
+            <input
+              type="email"
+              id="briefEmail"
+              name="email"
+              placeholder="Your email address"
+              data-fs-field
+              required
+            />
+            <span class="fs-field-error" data-fs-error="email"></span>
+          </div>
+
+          <div class="brief-field brief-field--full">
+            <label for="briefScope" class="sr-only">Project scope</label>
+            <input
+              type="text"
+              id="briefScope"
+              name="scope"
+              placeholder="Scope (e.g. Node.js API, Python Backend, Portfolio UI)"
+              data-fs-field
+              required
+            />
+            <span class="fs-field-error" data-fs-error="scope"></span>
+          </div>
+
+          <div class="brief-field brief-field--full">
+            <label for="briefMessage" class="sr-only">Project details</label>
+            <textarea
+              id="briefMessage"
+              name="message"
+              rows="3"
+              placeholder="Tell me about your timeline, goals, and what you need built..."
+              data-fs-field
+              required
+            ></textarea>
+            <span class="fs-field-error" data-fs-error="message"></span>
+          </div>
+        </div>
+
+        <div class="brief-actions">
+          <button type="submit" class="cta-btn" data-fs-submit-btn>
+            <span data-roll>Send Project Brief ↗</span>
+          </button>
+          <button type="button" class="outline-btn" id="copyOnlyBtn">
+            <span>Copy Brief Text</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- Giant Editorial Signature Wordmark -->
+      <div class="footer-wordmark-wrap" data-reveal>
+        <a href="#work" class="footer-wordmark" aria-label="Minzo — Scroll to top">MINZO</a>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom__left">© 2026 Minzo (Minzonabido) · Bangladesh</div>
+        <div class="footer-bottom__center">
+          <a href="https://github.com/avoidminzo" target="_blank" rel="noopener noreferrer" data-roll>GitHub ↗</a>
+          <a href="https://www.instagram.com/avoid_minzo" target="_blank" rel="noopener noreferrer" data-roll>Instagram ↗</a>
+          <a href="https://www.tiktok.com/@minzonabido" target="_blank" rel="noopener noreferrer" data-roll>TikTok ↗</a>
+          <a href="https://discord.com/users/1188381790675677265" target="_blank" rel="noopener noreferrer" data-roll>Discord ↗</a>
+        </div>
+        <div class="footer-bottom__right">
+          <a href="#work">Back to top ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       PROJECT WINDOW / CASE STUDY OVERLAY (#work/<slug>)
+       ========================================================= -->
+  <div
+    class="project-window"
+    id="projectWindow"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="pwTitle"
+  >
+    <div class="pw-topbar">
+      <div class="container pw-topbar__inner">
+        <button type="button" class="pw-back-btn" id="pwCloseBtn">
+          <span>← All work</span>
+        </button>
+        <div class="pw-index" id="pwIndex">01 / 08</div>
+        <button type="button" class="pw-esc-btn" id="pwEscBtn" aria-label="Close project window">
+          ESC ✕
+        </button>
+      </div>
+    </div>
+
+    <div class="pw-scroll" id="pwScroll">
+      <div class="container pw-body">
+        <!-- Header Split -->
+        <div class="pw-header">
+          <div class="pw-header__left">
+            <span class="eyebrow" id="pwAccentLabel">CASE STUDY</span>
+            <h2 class="pw-title" id="pwTitle">Project Title</h2>
+            <p class="pw-summary" id="pwSummary"></p>
+          </div>
+
+          <div class="pw-header__right">
+            <div class="pw-meta-block">
+              <span class="pw-meta-label">DELIVERABLES</span>
+              <div class="pw-deliverables" id="pwDeliverables"></div>
+            </div>
+            <div class="pw-meta-pair">
+              <div>
+                <span class="pw-meta-label">DISCIPLINE</span>
+                <p class="pw-meta-val" id="pwDiscipline"></p>
+              </div>
+              <div>
+                <span class="pw-meta-label">CLIENT / YEAR</span>
+                <p class="pw-meta-val" id="pwClientYear"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Showcase Visual / Code Inspector Toggle -->
+        <div class="pw-stage">
+          <div class="pw-stage__bar">
+            <div class="pw-stage__tabs">
+              <button type="button" class="pw-stage-tab is-active" data-stage="visual">VISUAL PREVIEW</button>
+              <button type="button" class="pw-stage-tab" data-stage="code">ARCHITECTURE SNIPPET</button>
+            </div>
+            <div class="pw-stage__links">
+              <a href="#" target="_blank" rel="noopener noreferrer" id="pwRepoLink">GitHub Repo ↗</a>
+            </div>
+          </div>
+
+          <div class="pw-stage__viewport">
+            <div class="pw-visual-pane is-active" id="pwVisualPane">
+              <img id="pwImage" src="" alt="" />
+              <div class="pw-schematic-fallback" id="pwFallback" aria-hidden="true"></div>
+            </div>
+            <div class="pw-code-pane" id="pwCodePane">
+              <pre><code id="pwCode"></code></pre>
+            </div>
+          </div>
+        </div>
+
+        <!-- Metrics Strip -->
+        <div class="pw-metrics" id="pwMetrics"></div>
+
+        <!-- Overview + Tools Used -->
+        <div class="pw-details-grid">
+          <div class="pw-narrative" id="pwOverview"></div>
+          <div class="pw-tools-box">
+            <span class="pw-meta-label">TOOLS &amp; STACK USED</span>
+            <div class="pw-tools-grid" id="pwTools"></div>
+          </div>
+        </div>
+
+        <!-- Next Project Link -->
+        <div class="pw-next-wrap">
+          <span class="eyebrow">NEXT PROJECT</span>
+          <button type="button" class="pw-next-card" id="pwNextBtn">
+            <div>
+              <span class="pw-next-title" id="pwNextTitle">Next Project</span>
+              <span class="pw-next-sub" id="pwNextSub">Discipline · Year</span>
+            </div>
+            <span class="pw-next-arrow">↗</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./projects.js"></script>
+  <script src="./app.js"></script>
+  <script>
+    window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+    formspree('initForm', { formElement: '#briefComposer', formId: 'xaeoggpd' });
+  </script>
+  <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+</body>
+</html>

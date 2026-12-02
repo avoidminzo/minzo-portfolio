@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Minzo logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0b2b3a"/>
+      <stop offset="1" stop-color="#03080d"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#12a8e8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <g transform="translate(3.2 3.2) scale(1.6)">
+    <path d="M4 30V6H12.5L18 16.2L23.5 6H32V30H25.2V17.4L18 29.8L10.8 17.4V30H4Z" fill="#f5f7f8"/>
+    <rect x="27" y="6" width="5" height="5" fill="#12a8e8"/>
+  </g>
+</svg>
