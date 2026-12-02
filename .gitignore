@@ -1,0 +1,9 @@
+# Readable source stays on this machine only (never pushed/deployed)
+/src/
+
+# Local testing / build artifacts
+/test-build/
+/node_modules/
+
+# Personal notes (kept locally, not public)
+/My details.txt
