@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://avoidminzo.github.io/minzo-portfolio/sitemap.xml
